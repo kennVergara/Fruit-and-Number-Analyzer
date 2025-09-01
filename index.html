@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fruit & Number Analyzer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Fruit & Number Analyzer</h1>
+
+<div class="container">
+
+<h2>Step 1: Name & Number</h2>
+<label>Your Name:</label>
+<input type="text" id="nameInput"><br><br>
+
+<label>Enter a Number:</label>
+<input type="number" id="numInput"><br><br>
+
+<button onclick="processUserData()">Submit</button>
+<hr>
+
+
+<h2>Step 2: Sentence</h2>
+<label>Type a short sentence:</label><br>
+<input type="text" id="sentenceInput" size="40"><br><br>
+<button onclick="processSentence()">Convert</button>
+<hr>
+<!-- 3. Fruits -->
+<h2>Step 3: Favorite Fruits</h2>
+<label>Enter 3 favorite fruits (comma separated):</label><br>
+<input type="text" id="fruitsInput" placeholder="e.g. apple, mango, banana"><br><br>
+<button onclick="processFruits()">Show Fruits</button>
+<hr>
+
+<!-- Results -->
+<h2>Results:</h2>
+<pre id="output"></pre>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
